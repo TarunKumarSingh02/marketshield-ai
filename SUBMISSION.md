@@ -1,7 +1,7 @@
 # Problem 3 – Adversarial Market-Making Agent
-**Candidate Name:** [Full Name]  
-**Institution & Roll Identifier:** [College | Roll Number]  
-**GitHub Repository Link:** [URL]  
+**Candidate Name:** [TARUN KUMAR SINGH]  
+**Institution & Roll Identifier:** [VIT BHOPAL | 23BCE11421]  
+**GitHub Repository Link:** []  
 **Target Commit Hash:** [Tested code SHA; final frozen HEAD supplied externally]
 
 ## 1. Problem Definition
