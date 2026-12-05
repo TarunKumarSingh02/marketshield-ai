@@ -1,0 +1,6 @@
+[project]
+name = "marketshield-ai"
+version = "1.0.0"
+description = "Simulated adversarial market-making agent"
+requires-python = ">=3.13"
+dependencies = []

@@ -1,0 +1,54 @@
+{
+  "elapsed_seconds": 0.010703,
+  "paired_events_per_second": 93432.56,
+  "adaptive": {
+    "events": 1000,
+    "pnl_ticks": 491,
+    "liquidation_adjusted_pnl_ticks": 487,
+    "cash_ticks": 99957,
+    "inventory": -1,
+    "max_abs_inventory": 6,
+    "fills": 288,
+    "units": 499,
+    "fees_ticks": 499,
+    "max_drawdown_ticks": 171,
+    "spread_capture_ticks": 1917,
+    "next_event_markout_ticks": -565,
+    "adverse_fill_unit_fraction": 0.348697,
+    "step_latency_us": {
+      "p50": 3.756,
+      "p95": 5.108,
+      "p99": 17.463
+    }
+  },
+  "baseline": {
+    "events": 1000,
+    "pnl_ticks": -8217,
+    "liquidation_adjusted_pnl_ticks": -8237,
+    "cash_ticks": 489113,
+    "inventory": -5,
+    "max_abs_inventory": 20,
+    "fills": 604,
+    "units": 1051,
+    "fees_ticks": 1051,
+    "max_drawdown_ticks": 8425,
+    "spread_capture_ticks": 3153,
+    "next_event_markout_ticks": -1375,
+    "adverse_fill_unit_fraction": 0.367269,
+    "step_latency_us": {
+      "p50": 2.994,
+      "p95": 3.753,
+      "p99": 14.454
+    }
+  },
+  "seed": 42,
+  "scenario": "mixed",
+  "environment": {
+    "python": "3.13.5",
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "logical_cpus": 5,
+    "workers": 1
+  },
+  "scope": "Synthetic/replayed ticks, integer accounting, immediate matching, no queue/latency/network/market impact; latency includes validation and settlement."
+}

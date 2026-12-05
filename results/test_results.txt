@@ -1,0 +1,28 @@
+test_adversarial_random_invariants (test_marketshield.EngineTests.test_adversarial_random_invariants) ... ok
+test_bad_config (test_marketshield.EngineTests.test_bad_config) ... ok
+test_buy_accounting (test_marketshield.EngineTests.test_buy_accounting) ... ok
+test_comparison_same_workload (test_marketshield.EngineTests.test_comparison_same_workload) ... ok
+test_defense_reduce_only (test_marketshield.EngineTests.test_defense_reduce_only) ... ok
+test_discontinuous_mid (test_marketshield.EngineTests.test_discontinuous_mid) ... ok
+test_duplicate_is_atomic (test_marketshield.EngineTests.test_duplicate_is_atomic) ... ok
+test_empty_report (test_marketshield.EngineTests.test_empty_report) ... ok
+test_fee_and_markout (test_marketshield.EngineTests.test_fee_and_markout) ... ok
+test_invalid_event (test_marketshield.EngineTests.test_invalid_event) ... ok
+test_invalid_quote_rejected (test_marketshield.EngineTests.test_invalid_quote_rejected) ... ok
+test_inventory_cap (test_marketshield.EngineTests.test_inventory_cap) ... ok
+test_low_mid (test_marketshield.EngineTests.test_low_mid) ... ok
+test_negative_inventory_cap (test_marketshield.EngineTests.test_negative_inventory_cap) ... ok
+test_no_cross_no_fill (test_marketshield.EngineTests.test_no_cross_no_fill) ... ok
+test_no_lookahead (test_marketshield.EngineTests.test_no_lookahead) ... ok
+test_no_trade (test_marketshield.EngineTests.test_no_trade) ... ok
+test_out_of_order (test_marketshield.EngineTests.test_out_of_order) ... ok
+test_partial_fill (test_marketshield.EngineTests.test_partial_fill) ... ok
+test_replay_duplicate_key (test_marketshield.EngineTests.test_replay_duplicate_key) ... ok
+test_roundtrip (test_marketshield.EngineTests.test_roundtrip) ... ok
+test_seeded_determinism (test_marketshield.EngineTests.test_seeded_determinism) ... ok
+test_sell_accounting (test_marketshield.EngineTests.test_sell_accounting) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.231s
+
+OK
