@@ -1,8 +1,8 @@
 # Problem 3 – Adversarial Market-Making Agent
 **Candidate Name:** [TARUN KUMAR SINGH]  
 **Institution & Roll Identifier:** [VIT BHOPAL | 23BCE11421]  
-**GitHub Repository Link:** []  
-**Target Commit Hash:** [Tested code SHA; final frozen HEAD supplied externally]
+**GitHub Repository Link:** [https://github.com/TarunKumarSingh02/marketshield-ai]  
+**Target Commit Hash:** [ec23172c93cc67fbe979dfc473e091684c7b4bda]
 
 ## 1. Problem Definition
 Market makers post bid and ask quotes to earn spreads, but informed traders can execute immediately before adverse price moves. Accumulated inventory increases directional exposure. MarketShield explores adaptive quoting and bounded inventory under simulated normal, volatile and toxic order flow.
